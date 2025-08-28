@@ -1,0 +1,110 @@
+body{
+    background-color: rgb(226, 232, 233);
+    padding: 10px;
+}
+
+.praba{
+    background-color: rgba(11, 127, 88, 0.226);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    
+    
+    
+      
+}
+input[type="text"]{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 400px;
+    height: 25px;
+    text-align: center;
+    
+
+}
+.subi img{
+         
+         border-radius: 50px;
+         padding: 20px;
+}
+.siva a{
+       text-decoration: none;
+       font-weight: bolder;
+       color: black;
+       padding: 30px ;
+
+}
+
+.sudha{
+    padding: 30px;
+    display: flex;
+    gap: 135px;
+    text-align: center;
+    
+}
+.sudha img{
+    border-radius: 70px;
+
+}
+.praba1{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+   
+}
+.praba2{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+
+.praba3{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+
+.praba4{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+
+
+.praba5{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+
+.praba6{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+.praba7{
+    background-color: aquamarine;
+    width: 20%;
+    padding: 10px;
+    border: solid black;
+    border-radius: 5px;
+     text-align: center;
+}
+
+

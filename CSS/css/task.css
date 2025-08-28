@@ -1,0 +1,26 @@
+body{
+    margin: 0%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(97, 212, 212);
+    gap: 10px;
+    flex-direction: row;
+}
+.box{
+    background-color: black;
+    color: red;
+    margin: 0%;
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    border: 2px solid blue;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bolder ;
+    
+}

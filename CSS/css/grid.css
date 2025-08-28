@@ -1,0 +1,15 @@
+.container{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+     gap: 10px;
+
+}
+.box{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    grid-template-columns: 100px 100px 100px;
+   
+    text-align: center;
+    font-weight: bolder;
+}
